@@ -1,6 +1,6 @@
 /* 伴讀 HK PWA 快取：網絡優先，離線先用快取，確保更新即時生效。
    只快取同源網站檔案；天氣、OCR 等外部請求唔入快取。 */
-const CACHE = "bandu-hk-v1";
+const CACHE = "bandu-hk-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (event) => {
